@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Powder Blue Theme -->
+    <color name="powder_blue_50">#F0F8FF</color>
+    <color name="powder_blue_100">#E0F2FE</color>
+    <color name="powder_blue_200">#BAE6FD</color>
+    <color name="powder_blue_300">#7DD3FC</color>
+    <color name="powder_blue_400">#38BDF8</color>
+    <color name="powder_blue_500">#0EA5E9</color>
+    <color name="powder_blue_600">#0284C7</color>
+    <color name="powder_blue_700">#0369A1</color>
+    <color name="powder_blue_800">#075985</color>
+    <color name="powder_blue_900">#0C4A6E</color>
+
+    <!-- Soft Pink Theme -->
+    <color name="soft_pink_50">#FDF2F8</color>
+    <color name="soft_pink_100">#FCE7F3</color>
+    <color name="soft_pink_200">#FBCFE8</color>
+    <color name="soft_pink_300">#F9A8D4</color>
+    <color name="soft_pink_400">#F472B6</color>
+    <color name="soft_pink_500">#EC4899</color>
+    <color name="soft_pink_600">#DB2777</color>
+    <color name="soft_pink_700">#BE185D</color>
+    <color name="soft_pink_800">#9D174D</color>
+    <color name="soft_pink_900">#831843</color>
+
+    <!-- Soft Yellow Theme -->
+    <color name="soft_yellow_50">#FEFCE8</color>
+    <color name="soft_yellow_100">#FEF3C7</color>
+    <color name="soft_yellow_200">#FDE68A</color>
+    <color name="soft_yellow_300">#FCD34D</color>
+    <color name="soft_yellow_400">#FBBF24</color>
+    <color name="soft_yellow_500">#F59E0B</color>
+    <color name="soft_yellow_600">#D97706</color>
+    <color name="soft_yellow_700">#B45309</color>
+    <color name="soft_yellow_800">#92400E</color>
+    <color name="soft_yellow_900">#78350F</color>
+
+    <!-- Soft Green Theme -->
+    <color name="soft_green_50">#F0FDF4</color>
+    <color name="soft_green_100">#DCFCE7</color>
+    <color name="soft_green_200">#BBF7D0</color>
+    <color name="soft_green_300">#86EFAC</color>
+    <color name="soft_green_400">#4ADE80</color>
+    <color name="soft_green_500">#22C55E</color>
+    <color name="soft_green_600">#16A34A</color>
+    <color name="soft_green_700">#15803D</color>
+    <color name="soft_green_800">#166534</color>
+    <color name="soft_green_900">#14532D</color>
+
+    <!-- Neutral colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#1F2937</color>
+    <color name="gray_50">#F9FAFB</color>
+    <color name="gray_100">#F3F4F6</color>
+    <color name="gray_200">#E5E7EB</color>
+    <color name="gray_300">#D1D5DB</color>
+    <color name="gray_400">#9CA3AF</color>
+    <color name="gray_500">#6B7280</color>
+    <color name="gray_600">#4B5563</color>
+    <color name="gray_700">#374151</color>
+    <color name="gray_800">#1F2937</color>
+    <color name="gray_900">#111827</color>
+
+    <!-- Status colors -->
+    <color name="red_500">#EF4444</color>
+    <color name="green_500">#10B981</color>
+    <color name="yellow_500">#F59E0B</color>
+    <color name="blue_500">#3B82F6</color>
+</resources>

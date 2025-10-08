@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.Bibble" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/powder_blue_500</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/powder_blue_100</item>
+        <item name="colorOnPrimaryContainer">@color/powder_blue_900</item>
+        
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/soft_pink_500</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/soft_pink_100</item>
+        <item name="colorOnSecondaryContainer">@color/soft_pink_900</item>
+        
+        <!-- Tertiary brand color. -->
+        <item name="colorTertiary">@color/soft_yellow_500</item>
+        <item name="colorOnTertiary">@color/black</item>
+        <item name="colorTertiaryContainer">@color/soft_yellow_100</item>
+        <item name="colorOnTertiaryContainer">@color/soft_yellow_900</item>
+        
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+        
+        <!-- Background colors -->
+        <item name="android:colorBackground">@color/white</item>
+        <item name="colorSurface">@color/powder_blue_50</item>
+        <item name="colorOnSurface">@color/black</item>
+        
+        <!-- Error colors -->
+        <item name="colorError">@color/red_500</item>
+        <item name="colorOnError">@color/white</item>
+        
+        <!-- Customize your theme here. -->
+        <item name="android:windowBackground">@color/white</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">true</item>
+    </style>
+</resources>
